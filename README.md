@@ -8,6 +8,14 @@ URL: `https://github.com/Byfer1124/BuscaminasPOO.git`
 
 ---
 
+**📌 Descripción del proyecto**
+Este proyecto consiste en el desarrollo de un juego de Buscaminas utilizando el lenguaje de programación Java, aplicando los principios de la Programación Orientada a Objetos (POO).
+
+El juego se ejecuta mediante una interfaz de consola y presenta un tablero de 10 × 10 casillas, en el cual se distribuyen aleatoriamente 10 minas. El objetivo del jugador es descubrir todas las casillas que no contienen minas sin activar ninguna de ellas.
+
+El desarrollo aplica conceptos de encapsulamiento, organización por paquetes, separación de responsabilidades mediante el patrón MVC, manejo de excepciones, persistencia de datos y pruebas unitarias.
+
+---
 **🎯 Objetivos**
 
 &bull; Aplicar los principios fundamentales de la Programación Orientada a Objetos.  
