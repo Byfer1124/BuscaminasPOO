@@ -40,10 +40,30 @@ El desarrollo aplica conceptos de encapsulamiento, organización por paquetes, s
 
 ## 🚀 Características del juego
 
-* **Arquitectura MVC:** Separación estricta de responsabilidades entre la lógica del negocio (`modelo`), la gestión de flujos (`controlador`) y la interfaz de usuario por consola (`vista`).
-* **Algoritmo Recursivo de Sorteo:** Emparejamiento dinámico y aleatorio que avanza de forma consecutiva por las fases de **Octavos de Final, Cuartos de Final, Semifinales y Gran Final**.
-* **Persistencia de Datos:** Capacidad de guardar y cargar el estado completo del torneo (incluyendo equipos e historial de partidos) en un archivo binario (`torneo.ser`) mediante la interfaz `Serializable`.
-* **Excepciones Personalizadas:** Control robusto de errores mediante clases como `NumeroEquiposInvalidoException` y `SorteoInvalidoException`.
+&bull; Tablero de 10 filas × 10 columnas.  
+&bull; Distribución aleatoria de 10 minas.  
+&bull; Identificación de filas mediante letras (A-J) y columnas mediante números (1-10).  
+&bull; Descubrimiento de casillas y visualización de minas adyacentes.  
+&bull; Descubrimiento automático de casillas cercanas cuando no existen minas adyacentes.  
+&bull; Marcado y desmarcado de posibles ubicaciones de minas.  
+&bull; Detección de victoria y derrota.  
+&bull; Validación de coordenadas ingresadas por el usuario.  
+&bull; Guardado y recuperación de partidas mediante serialización.  
+&bull; Manejo de excepciones personalizadas.
+
+---
+
+**🏗️ Arquitectura del proyecto**
+
+| Paquete | Responsabilidad |
+| :--- | :--- |
+| `buscaminas.app` | Contiene el punto de entrada de la aplicación. |
+| `buscaminas.modelo` | Contiene las clases que representan la lógica y los elementos del juego. |
+| `buscaminas.vista` | Gestiona la presentación del tablero y la interacción por consola. |
+| `buscaminas.controlador` | Coordina las acciones del usuario y la comunicación entre los componentes. |
+| `buscaminas.persistencia` | Gestiona el almacenamiento y recuperación de las partidas. |
+| `buscaminas.excepciones` | Contiene las excepciones personalizadas del sistema. |
+| `buscaminas.pruebas` | Contiene las pruebas unitarias desarrolladas con JUnit 5. |
 
 ---
 
