@@ -67,6 +67,44 @@ El desarrollo aplica conceptos de encapsulamiento, organización por paquetes, s
 
 ---
 
+**Patrón Modelo-Vista-Controlador (MVC)**
+
+La arquitectura MVC permite separar las responsabilidades del sistema:  
+&bull; Modelo: administra las casillas, el tablero, las reglas y el estado de la partida.  
+&bull; Vista: presenta la información del juego y recibe las interacciones del usuario.  
+&bull; Controlador: procesa las acciones del jugador y coordina la comunicación entre el modelo y la vista.
+
+---
+
+**🧪 Pruebas unitarias**
+
+Se utiliza JUnit 5 para verificar el comportamiento de los principales componentes del sistema.  
+Las pruebas contemplan:  
+&bull; Funcionamiento de las casillas.  
+&bull; Inicialización y comportamiento del tablero.  
+&bull; Descubrimiento y marcado de casillas.  
+&bull; Condiciones de victoria y derrota.  
+&bull; Validación de coordenadas.  
+&bull; Manejo de excepciones.  
+&bull; Guardado y recuperación de partidas.  
+También se documentó un ciclo de desarrollo guiado por pruebas (TDD) para la validación de rutas de persistencia, siguiendo las etapas RED, GREEN y REFACTOR.
+
+---
+
+**💾 Persistencia de datos**
+
+El sistema utiliza serialización de objetos de Java para guardar y recuperar el estado de una partida.  
+
+La implementación se realiza mediante la interfaz `PersistenciaJuego` y su clase concreta `PersistenciaSerializada`.  
+
+El archivo utilizado para almacenar la partida es:  
+
+`partida.dat`  
+
+Esto permite conservar el estado del juego y recuperarlo posteriormente.
+
+---
+
 🚀 **Instrucciones para clonar el proyecto desde Eclipse:**
 
 1. Abre Eclipse IDE.
