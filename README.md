@@ -10,13 +10,13 @@ URL: `https://github.com/Byfer1124/BuscaminasPOO.git`
 
 **🎯 Objetivos**
 
-• Aplicar los principios fundamentales de la Programación Orientada a Objetos.
-• Implementar un juego interactivo mediante Java.
-• Organizar el código utilizando una arquitectura basada en el patrón Modelo-Vista-Controlador (MVC).
-• Implementar el manejo de excepciones para controlar errores durante la ejecución.
-• Incorporar persistencia mediante serialización de objetos.
-• Aplicar técnicas de código limpio y refactorización.
-• Verificar el funcionamiento del sistema mediante pruebas unitarias con JUnit 5.
+&bull; Aplicar los principios fundamentales de la Programación Orientada a Objetos.  
+&bull; Implementar un juego interactivo mediante Java.  
+&bull; Organizar el código utilizando una arquitectura basada en el patrón Modelo-Vista-Controlador (MVC).  
+&bull; Implementar el manejo de excepciones para controlar errores durante la ejecución.  
+&bull; Incorporar persistencia mediante serialización de objetos.  
+&bull; Aplicar técnicas de código limpio y refactorización.  
+&bull; Verificar el funcionamiento del sistema mediante pruebas unitarias con JUnit 5.
 
 ---
 
