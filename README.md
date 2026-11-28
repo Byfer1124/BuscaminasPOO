@@ -106,12 +106,23 @@ Esto permite conservar el estado del juego y recuperarlo posteriormente.
 ---
 
 🚀 **Instrucciones para clonar el proyecto desde Eclipse:**
+**Requisitos previos**
 
-1. Abre Eclipse IDE.
+&bull; Tener instalado Java JDK 21.  
+&bull; Contar con Eclipse IDE o un entorno compatible con proyectos Java.  
+&bull; Importar o clonar el repositorio.
+
+**Pasos para ejecutar**
+
+1. Clonar el repositorio:
+   
+   URL: `https://github.com/Byfer1124/BuscaminasPOO.git`
+   
+2. Abrir Eclipse IDE
 
 ![inicioeclips](https://github.com/Byfer1124/SorteoDeEquipos/blob/40993f4a833cd1b212669a961670a2cfedcfe791/1.png)
 
-2. Selecciona **File → Import**.
+3. Selecciona **File → Import**.
 
 ![fileimport](https://github.com/Byfer1124/SorteoDeEquipos/blob/03fbe1d304067edacfd004d8366df9b8325124be/2.png)
 
