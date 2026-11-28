@@ -53,20 +53,6 @@ El desarrollo aplica conceptos de encapsulamiento, organización por paquetes, s
 
 ---
 
-**🏗️ Arquitectura del proyecto**
-
-| Paquete | Responsabilidad |
-| :--- | :--- |
-| `buscaminas.app` | Contiene el punto de entrada de la aplicación. |
-| `buscaminas.modelo` | Contiene las clases que representan la lógica y los elementos del juego. |
-| `buscaminas.vista` | Gestiona la presentación del tablero y la interacción por consola. |
-| `buscaminas.controlador` | Coordina las acciones del usuario y la comunicación entre los componentes. |
-| `buscaminas.persistencia` | Gestiona el almacenamiento y recuperación de las partidas. |
-| `buscaminas.excepciones` | Contiene las excepciones personalizadas del sistema. |
-| `buscaminas.pruebas` | Contiene las pruebas unitarias desarrolladas con JUnit 5. |
-
----
-
 **Patrón Modelo-Vista-Controlador (MVC)**
 
 La arquitectura MVC permite separar las responsabilidades del sistema:  
@@ -153,20 +139,63 @@ Esto permite conservar el estado del juego y recuperarlo posteriormente.
 
 ---
 
-📁 **Estructura del proyecto**
+**📁🏗️ Arquitectura del proyecto**
 
 El repositorio está organizado de la siguiente manera:
 
 ```text
 
-SorteoDeEquipos/
+BuscaminasPOO/
 ├── src/
-│   ├── controlador/    # ControladorTorneo.java (Lógica de control y flujos)
-│   ├── modelo/         # Entidades (Torneo, Equipo, Partido) y Excepciones
-│   └── vista/          # Main.java y gestión de consola
-├── img/                # Carpeta de imágenes y recursos
-├── diagrama.uxf        # Diagrama UML (UMLet)
-└── torneo.ser          # Archivo binario de persistencia (Serialización)
+│   └── buscaminas/
+│       ├── app/               
+│       │   └── Main.java                  # Punto de entrada del programa
+│       ├── modelo/                        
+│       │   ├── Casilla.java               # Representación de cada casilla
+│       │   ├── Tablero.java               # Gestión del tablero y minas
+│       │   ├── Juego.java                 # Lógica y estado de la partida
+│       │   ├── EstadoJuego.java            # Estados de la partida
+│       │   └── ResultadoDescubrimiento.java # Resultados al descubrir casillas
+│       ├── vista/
+│       │   └── VistaConsola.java          # Interfaz de usuario por consola
+│       ├── controlador/
+│       │   └── ControladorJuego.java       # Control de flujo e interacción
+│       ├── persistencia/
+│       │   ├── PersistenciaJuego.java      # Contrato de persistencia
+│       │   └── PersistenciaSerializada.java # Guardado y carga de partidas
+│       ├── excepciones/
+│       │   ├── CoordenadaInvalidaException.java
+│       │   └── PartidaFinalizadaException.java
+│       └── pruebas/
+│           ├── CasillaTest.java
+│           ├── TableroTest.java
+│           ├── JuegoTest.java
+│           ├── ControladorJuegoTest.java
+│           └── PersistenciaSerializadaTest.java
+├── partida.dat                  # Archivo de persistencia binaria
+├── umldiagrama.uxf              # Diagrama de clases UML
+└── README.md                    # Documentación del proyecto
+
+
+| Paquete | Responsabilidad |
+| :--- | :--- |
+| `buscaminas.app` | Contiene el punto de entrada de la aplicación. |
+| `buscaminas.modelo` | Contiene las clases que representan la lógica y los elementos del juego. |
+| `buscaminas.vista` | Gestiona la presentación del tablero y la interacción por consola. |
+| `buscaminas.controlador` | Coordina las acciones del usuario y la comunicación entre los componentes. |
+| `buscaminas.persistencia` | Gestiona el almacenamiento y recuperación de las partidas. |
+| `buscaminas.excepciones` | Contiene las excepciones personalizadas del sistema. |
+| `buscaminas.pruebas` | Contiene las pruebas unitarias desarrolladas con JUnit 5. |
+
+### Descripción de los paquetes
+
+&bull; `app`: contiene la clase principal que inicia la ejecución del juego.  
+&bull; `modelo`: contiene las clases que representan las casillas, el tablero, la lógica de la partida y sus estados.  
+&bull; `vista`: se encarga de mostrar el tablero, las opciones y los mensajes mediante la consola.  
+&bull; `controlador`: coordina las acciones del jugador y la comunicación entre el modelo y la vista.  
+&bull; `persistencia`: define e implementa los mecanismos para guardar y recuperar partidas mediante serialización.  
+&bull; `excepciones`: contiene las excepciones personalizadas utilizadas para controlar situaciones específicas durante la ejecución.  
+&bull; `pruebas`: contiene las pruebas unitarias desarrolladas con JUnit 5 para verificar el comportamiento de las clases principales.
 
 📐 Diagrama UML
 
