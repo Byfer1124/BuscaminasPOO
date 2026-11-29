@@ -106,7 +106,7 @@ Esto permite conservar el estado del juego y recuperarlo posteriormente.
    
 2. Abrir Eclipse IDE
 
-![inicioeclips](https://github.com/Byfer1124/SorteoDeEquipos/blob/40993f4a833cd1b212669a961670a2cfedcfe791/1.png)
+![inicioeclips](https://github.com/Byfer1124/BuscaminasPOO/blob/b9d306dd0dc87bccb7a65f5ab06f8f9098c4261e/src/img/1.png)
 
 3. Selecciona **File → Import**.
 
