@@ -201,3 +201,11 @@ Eclipse Foundation. (2026). Eclipse IDE para desarrolladores de Java. Obtenido d
 JUnit Team. (s.f.). JUnit 5 User Guide. Obtenido de JUnit: https://junit.org/junit5/docs/current/user-guide/  
 Martin, R. C. (2009). Clean Code: A Handbook of Agile Software Craftsmanship. Upper Saddle River: Prentice Hall.  
 UMLet. (s.f.). UMLet: UML Tool for Fast UML Diagrams. Obtenido de UMLet: https://umlet.com/
+
+---
+
+**👨‍💻 Autor**
+
+**Monge Loja Byron Fernando**
+
+Examen práctico desarrollado de manera individual para la asignatura de Programación Orientada a Objetos de la Universidad Politécnica Salesiana (UPS).
