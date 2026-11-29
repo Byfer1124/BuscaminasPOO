@@ -189,16 +189,14 @@ BuscaminasPOO/
 | `buscaminas.pruebas` | Contiene las pruebas unitarias desarrolladas con JUnit 5. |
 ---
 
-### Descripción de los paquetes
+**📐 Diagrama UML**
 
-&bull; `app`: contiene la clase principal que inicia la ejecución del juego.  
-&bull; `modelo`: contiene las clases que representan las casillas, el tablero, la lógica de la partida y sus estados.  
-&bull; `vista`: se encarga de mostrar el tablero, las opciones y los mensajes mediante la consola.  
-&bull; `controlador`: coordina las acciones del jugador y la comunicación entre el modelo y la vista.  
-&bull; `persistencia`: define e implementa los mecanismos para guardar y recuperar partidas mediante serialización.  
-&bull; `excepciones`: contiene las excepciones personalizadas utilizadas para controlar situaciones específicas durante la ejecución.  
-&bull; `pruebas`: contiene las pruebas unitarias desarrolladas con JUnit 5 para verificar el comportamiento de las clases principales.
+El proyecto cuenta con un diagrama de clases UML que representa la estructura del sistema, sus principales componentes y las relaciones entre las clases.
 
-📐 Diagrama UML
-
-El proyecto incluye el archivo `diagrama.uxf` elaborado con UMLet, el cual representa la arquitectura MVC, la herencia de las excepciones y las relaciones entre las clases del sistema.
+---
+**📚 Referencias**
+Oracle. (s.f.). Java Object Serialization Specification. Obtenido de Oracle: https://docs.oracle.com/en/java/javase/21/docs/specs/serialization/  
+Eclipse Foundation. (2026). Eclipse IDE para desarrolladores de Java. Obtenido de https://www.eclipse.org/ide/  
+JUnit Team. (s.f.). JUnit 5 User Guide. Obtenido de JUnit: https://junit.org/junit5/docs/current/user-guide/  
+Martin, R. C. (2009). Clean Code: A Handbook of Agile Software Craftsmanship. Upper Saddle River: Prentice Hall.  
+UMLet. (s.f.). UMLet: UML Tool for Fast UML Diagrams. Obtenido de UMLet: https://umlet.com/
