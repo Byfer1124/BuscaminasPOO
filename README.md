@@ -195,6 +195,7 @@ El proyecto cuenta con un diagrama de clases UML que representa la estructura de
 
 ---
 **📚 Referencias**
+
 Oracle. (s.f.). Java Object Serialization Specification. Obtenido de Oracle: https://docs.oracle.com/en/java/javase/21/docs/specs/serialization/  
 Eclipse Foundation. (2026). Eclipse IDE para desarrolladores de Java. Obtenido de https://www.eclipse.org/ide/  
 JUnit Team. (s.f.). JUnit 5 User Guide. Obtenido de JUnit: https://junit.org/junit5/docs/current/user-guide/  
