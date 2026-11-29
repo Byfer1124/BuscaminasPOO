@@ -176,6 +176,7 @@ BuscaminasPOO/
 ├── umldiagrama.uxf              # Diagrama de clases UML
 └── README.md                    # Documentación del proyecto
 
+---
 
 | Paquete | Responsabilidad |
 | :--- | :--- |
@@ -186,6 +187,7 @@ BuscaminasPOO/
 | `buscaminas.persistencia` | Gestiona el almacenamiento y recuperación de las partidas. |
 | `buscaminas.excepciones` | Contiene las excepciones personalizadas del sistema. |
 | `buscaminas.pruebas` | Contiene las pruebas unitarias desarrolladas con JUnit 5. |
+---
 
 ### Descripción de los paquetes
 
