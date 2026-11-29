@@ -176,7 +176,7 @@ BuscaminasPOO/
 ├── umldiagrama.uxf              # Diagrama de clases UML
 └── README.md                    # Documentación del proyecto
 
----
+''
 
 | Paquete | Responsabilidad |
 | :--- | :--- |
