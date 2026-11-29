@@ -176,7 +176,6 @@ BuscaminasPOO/
 ├── umldiagrama.uxf              # Diagrama de clases UML
 └── README.md                    # Documentación del proyecto
 
-
 | Paquete | Responsabilidad |
 | :--- | :--- |
 | `buscaminas.app` | Contiene el punto de entrada de la aplicación. |
